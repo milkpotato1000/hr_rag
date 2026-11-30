@@ -25,6 +25,8 @@ python3 scripts/first_handbook.py --out "../rag-lab-first"
 
 새 폴더의 `first-run.json`에 소스 SHA, 설치한 wheel의 해시, 검색 근거가 기록됩니다. `practice/evidence/result.json`에서 전달 청크 전문을 읽을 수 있습니다. 중간 실패 시 `failed_stage`와 `commands.log`의 마지막 명령을 확인하고 원인을 수정한 뒤 새 이름으로 다시 시작하세요. 기존 수동 설치 절차도 사용할 수 있습니다. [수동 설치](docs/learning/rag-package/install-current.md)
 
+Python 3.11.15와 3.13.15에서 위 설치·검색 절차를 터미널로 검증했습니다. 두 환경 모두 규정집 23쪽을 읽고 PDF 1쪽 BD-03을 2위로 전달했습니다. [3.11 결과](docs/verification/p032-s20-python311-pdf/3.11.json) · [3.13 결과](docs/verification/p032-s20-python311-pdf/3.13.json) · [수정 전 두 코딩 도구 실행 기록](docs/verification/p032-s20-clients/README.md)
+
 ### 준비된 로컬 Qwen으로 첫 답변 받기
 
 첫 검색을 완료했고 로컬 Ollama에 실습 모델 qwen3:4b가 준비돼 있다면, 소스 폴더에서 다음 명령을 실행하세요. 첫 실습 출력 이름을 바꿨다면 그 폴더 이름을 사용하세요.

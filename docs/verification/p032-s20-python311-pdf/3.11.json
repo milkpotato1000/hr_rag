@@ -1,0 +1,24 @@
+{
+  "source_sha": "bb2f5ce32c368d06e201244b830e0d0261d56b0e",
+  "python": "3.11.15",
+  "install": "complete",
+  "search": "complete",
+  "wheel": "milkpotato_rag_lab-0.1.0.dev1-py3-none-any.whl",
+  "wheel_sha256": "6eeaeec61702286914331b49c9cfefb3fcd9398f9014e70c4c48c904f86ca2a3",
+  "pdf_sha256": "1a199799cc3807fdaa6e0390784d58697d38a83d4708b2967ddead72dc4f9369",
+  "question": "생일 특별휴가는 사용 며칠 전까지 신청해야 하나요?",
+  "evidence": "practice/evidence/result.json",
+  "contexts": 5,
+  "matches": [
+    {
+      "rank": 2,
+      "page": 1,
+      "clause": "BD-03",
+      "quote": "생일 특별휴가는 사용 3영업일 전까지 휴가 시스템에서 신청하고 팀장의 승인을 받아야 한다."
+    }
+  ],
+  "generation_calls": 0,
+  "pages": 23,
+  "exit_code": 0,
+  "document_tests_passed": 19
+}
