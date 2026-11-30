@@ -7,12 +7,17 @@
   "document": "docs/planning/handoffs/P032.md",
   "summary": "S20 후속 Codex·Claude Code 로그인 실습 각 1회",
   "next_action": "정확 채택하고 실제 두 도구를 각각 호출하여 독립 first-run.json과 PDF 근거 확인",
-  "status": "PENDING",
+  "status": "SENT",
   "history": [
     {
       "status": "PENDING",
       "at": "2026-11-30T08:40:10.939392+00:00",
       "evidence": "Created locally; not sent"
+    },
+    {
+      "status": "SENT",
+      "at": "2026-11-30T08:40:28.795773+00:00",
+      "evidence": "기존 dev 채팅으로 명시 승인과 각 1회 실습 범위·SHA·준비 경로 전달."
     }
   ]
 }
