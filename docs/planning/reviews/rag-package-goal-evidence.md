@@ -1,8 +1,14 @@
 # RAG package 목표별 증거와 남은 작업
 
-2026-11-28 최신 plan 관찰. 아래 표는 현재 상태이며 하단의 날짜별 기록은 당시 관찰 이력이다. 전체 goal은 **미완료/active**다. 이전 goal turn들은 P024~P027 구현·검증/전달, P028 exact adoption, P029 실행 계약/직접 전달로 실제 상태를 진전시켰다. 2026-11-28 dev 최종78b85c8을 확인했다. P029 C1~C3는 전달됐고 C4는 도구 정책에 따른 파일 업로드 화면 관찰 차단이다. 구현/fixture/라이브/설치/화면 증거를 구별한다.
+현재 요구별 검증 결과는 [패키지 로드맵의 설치본 검증표](../rag-package-roadmap.md#설치본에서-확인한-범위--p032-s30-기준)에서 관리한다. 전체 목표는 진행 중이다.
 
-| 사용자 요구 | 현재 authoritative 증거 | 판정과 다음 행동 |
+사용자가 업로드한 PDF의 검증 기록에서 업로드 파일과 스냅샷의 SHA-256이 같고, 23쪽 각각의 본문이 공백 제외 기준으로 원문과 일치했다. 모든 쪽에서 한글을 읽었고 빈 쪽과 대체문자는 0개였다. 첫 쪽의 문서 제목과 마지막 쪽의 TR-11 조항도 확인할 수 있다. [업로드 스냅샷 검증값](https://github.com/milkpotato1000/hr_rag/blob/13a86f73618bbcd7458408b79af7bfb50e549d65/docs/verification/p029/upload-snapshot.json)
+
+## 2026-11-28 시점의 검증 이력
+
+아래 표와 후속 기록은 카드별 당시 검증 범위를 보존한다.
+
+| 사용자 요구 | 당시 확인한 증거 | 판정과 다음 행동 |
 | --- | --- | --- |
 | 문서 저장소 링크 입력 | P027 구현adc87a5, 완료41a469d; Drive PDF/TXT/MD·Google Docs PDF export,48테스트. OAuth SDK 실제설치/mock 인증 | 코드/모의 수집 검증 완료. 실제 사용자 계정·문서 E2E 미검증. P029 직접 링크 form 후 지정 파일/로그인 검증 필요 |
 | 인기 HF 공개 모델 기본, 유료 LLM API 선택 | P024 교육 자료, P025 Ollama/OpenAI Chat/Anthropic Messages 실제 adapter,18테스트. HF 후보/라이선스 정책은 roadmap | provider 코드는 완료. 사용자 선택 모델의 실제 추론/품질·여유 메모리 미검증. 카탈로그 popularity/revision/런타임 선택 및 검증 필요 |
