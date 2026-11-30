@@ -3,6 +3,7 @@ import contextlib
 import copy
 import io
 import json
+import os
 from pathlib import Path
 import socket
 import subprocess
@@ -28,6 +29,25 @@ class DocumentTests(unittest.TestCase):
         self.dns=patch.object(socket,'getaddrinfo',side_effect=AssertionError('DNS forbidden'));self.dns.start()
     def tearDown(self):
         self.dns.stop();self.connect.stop();self.temp.cleanup()
+
+    def test_pdf_worker_resolves_relative_staging_paths_before_changing_cwd(self):
+        previous = Path.cwd()
+        os.chdir(self.d)
+        self.addCleanup(os.chdir, previous)
+        relative = Path("staging")
+        relative.mkdir()
+        source = relative / 'original.pdf'
+        target = relative / 'pdf-result.json'
+        source.write_bytes(b'fixture')
+
+        def worker(command, *, cwd, **kwargs):
+            worker_input, worker_output = (cwd / arg for arg in command[-2:])
+            self.assertEqual(worker_input.read_bytes(), b'fixture')
+            worker_output.write_text('{"status":"ready"}')
+
+        with patch('rag_package.documents.subprocess.run', side_effect=worker):
+            self.assertEqual(parse_pdf(source, target), {'status': 'ready'})
+        self.assertFalse(target.exists())
 
     def sources(self,documents=None):
         docs=documents or [('one','md','# 자격\r\n생일 휴가 자격은 입사 후 3개월입니다.\r\n\r\n## 제외\r\n수습 직원은 제외합니다.\r\n'),('two','txt','생일 휴가 일수는 매년 1일입니다.\nCafe\u0301 원문입니다.')]

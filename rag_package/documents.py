@@ -16,7 +16,7 @@ def safe_id(value):return isinstance(value,str) and bool(re.fullmatch(r'[A-Za-z0
 
 def parse_pdf(path,target):
     try:
-        subprocess.run([sys.executable,'-m','rag_package.pdf_worker',str(path),str(target)],cwd=Path(__file__).resolve().parent.parent,
+        subprocess.run([sys.executable,'-m','rag_package.pdf_worker',str(path.absolute()),str(target.absolute())],cwd=Path(__file__).resolve().parent.parent,
                        stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=30,check=True)
         return read_json(target)
     except subprocess.TimeoutExpired:return {'status':'needs_review','reason':'pdf_timeout','pages':[]}
