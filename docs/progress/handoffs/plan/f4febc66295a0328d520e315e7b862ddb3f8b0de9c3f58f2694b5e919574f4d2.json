@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "WORK_READY",
+  "target_role": "dev",
+  "source_role": "plan",
+  "commit": "2af128446f21c351208bcbcf4b9a19751ab9c0f0",
+  "document": "docs/planning/handoffs/P032.md",
+  "summary": "S30 업로드 PDF 스냅샷에서 근거 답변 확인",
+  "next_action": "정확 채택 후 기존 업로드 항목·빌드·검색·4B 인용 원문을 대조",
+  "status": "PENDING",
+  "history": [
+    {
+      "status": "PENDING",
+      "at": "2026-11-30T07:05:08.762179+00:00",
+      "evidence": "Created locally; not sent"
+    }
+  ]
+}
