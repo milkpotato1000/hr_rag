@@ -1,0 +1,36 @@
+{
+  "client": "codex",
+  "exit_code": 0,
+  "elapsed_seconds": 48.4,
+  "reported": {
+    "BD-03": false,
+    "3영업일": false,
+    "1쪽": false,
+    "1페이지": false,
+    "1위": false,
+    "1순위": false,
+    "팀장": false
+  },
+  "error_category": null,
+  "first_run_exists": true,
+  "reply_characters": 427,
+  "command_events_or_turns": 4,
+  "reported_exact_quote": false,
+  "first_run": {
+    "source_sha": "1e2d093e4cecc2e015673140a9b2e89f0c312099",
+    "python": "3.11.15",
+    "install": "complete",
+    "search": "pending",
+    "wheel": "milkpotato_rag_lab-0.1.0.dev1-py3-none-any.whl",
+    "wheel_sha256": "dc5747bcc8d6dfe3918403bde0a9597af57f9e4e6ec70f4ca7c7c4b7924094af",
+    "pdf_sha256": "1a199799cc3807fdaa6e0390784d58697d38a83d4708b2967ddead72dc4f9369",
+    "question": "생일 특별휴가는 사용 며칠 전까지 신청해야 하나요?",
+    "failed_stage": "snapshot"
+  },
+  "first_run_sha256": "c0d79efa285737160683d4cd294c8f01c70c36c9f95f0752bd43ee13ca44de2f",
+  "snapshot_reason": "pdf_parse_failed",
+  "snapshot_pages": 0,
+  "independent_pdf_page": 1,
+  "independent_pdf_quote": "생일 특별휴가는 사용 3영업일 전까지 휴가 시스템에서 신청하고 팀장의 승인을 받아야 한다.",
+  "verified_ranks": null
+}
