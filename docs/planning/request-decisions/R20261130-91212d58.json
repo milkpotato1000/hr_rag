@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "R20261130-91212d58",
+  "request_sha256": "8d9a532beabcb52259595cf65a1aa2ad70a76457e37aac5e73271e9d4b840ced",
+  "disposition": "covered",
+  "cards": [
+    "P032"
+  ],
+  "reason": "S20 후속 계약으로 상대 경로를 수정하고 dev에서 두 Python 버전으로 검증했다.",
+  "review_reference": "docs/planning/specs/P032-s20-python311-pdf.md"
+}
