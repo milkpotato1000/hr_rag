@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "WORK_READY",
+  "target_role": "dev",
+  "source_role": "plan",
+  "commit": "efc865fa3ef245d5fc5517af9a748648efcf462e",
+  "document": "docs/planning/handoffs/P032.md",
+  "summary": "Python 3.11 PDF worker 상대 경로 수정",
+  "next_action": "기존 두 실습 기록 완료 후 정확 채택·설치본 검증, 계정 재호출 없음",
+  "status": "PENDING",
+  "history": [
+    {
+      "status": "PENDING",
+      "at": "2026-11-30T08:44:39.587305+00:00",
+      "evidence": "Created locally; not sent"
+    }
+  ]
+}
