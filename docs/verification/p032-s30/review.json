@@ -1,0 +1,177 @@
+{
+  "question": "생일 특별휴가를 신청하면 누구의 승인을 받아야 하나요?",
+  "answer": {
+    "status": "answered",
+    "answer": "팀장",
+    "citations": [
+      {
+        "chunk_id": "c-6e80c3bc37eb5cd3bf076571db82fe2363e05f595e2ccc6c250b9aef21850dd7",
+        "document_id": "upload-7f8bf9507bf64eb7b02e2d2b9c86b2f3",
+        "quote": "도인지 확인하여 해당 요청의 정정 이력을 남긴다.\nBD-03 신청 기한과 승인\n생일 특별휴가는 사용 3영업일 전까지 휴가 시스템에서 신청하고 팀장의 승인을 받아야 한다.\n접수 확인과 승인 통지를 별도 상태로 표시한다. 신청 내용을 확인했다는 안내에는 승인 여부가 아\n직 확인되지 않았는지를 함께 적는다. 담당자는 팀장의 판단을 대신하는 문구로 접수 메시지를 작\n성하지 않는다. 신청한 날짜와 승인 내역의 날짜가 다르면 어느 요청에 대한 통지인지 연결 관계부\n터 확인하고, 같은 이름의 다른 휴가 기록을 승인 근거로 붙이지 않는다.\nHR-V4-HANDBOOK / v4\n1\n\n\n제2절 신청 정보의 처리 [BD-S2]\nBD-04 접수부터 결과 통지까지\n휴가 시스템에서 접수한 생일 특별휴가 신청에는 신청자를 식별하는 정보",
+        "start": 640,
+        "end": 1040,
+        "pages": [
+          {
+            "page": 1,
+            "canonical_start": 640,
+            "canonical_end": 959,
+            "page_start": 640,
+            "page_end": 959
+          },
+          {
+            "page": 2,
+            "canonical_start": 961,
+            "canonical_end": 1040,
+            "page_start": 0,
+            "page_end": 79
+          }
+        ],
+        "heading_path": [
+          "제1장 생일 특별휴가와 포인트의 구분 [BD]"
+        ],
+        "source_fingerprint": "9b2b8d158de2f0e46fe98fb223c9764848d9b8569a2e9e90ccae88b3a5ca0197"
+      }
+    ]
+  },
+  "source_page": 1,
+  "rule": "생일 특별휴가는 사용 3영업일 전까지 휴가 시스템에서 신청하고 팀장의 승인을 받아야 한다.",
+  "original_files_preserved": 88,
+  "jobs": [
+    {
+      "id": "44b7d1c330324f1da5567e5394bf18eb",
+      "request_id": "41a630cf-edda-428b-ae25-fbfdd430cb45",
+      "payload_hash": "939e49a3ae628e79bb9b317d1a61e8ec403312241c6f97ab0c002ee355153792",
+      "input_fingerprint": "bf5c3c2bf66c0dedce116b16cdf79abb176510a133c8a936233f94ca74e98e41",
+      "kind": "snapshot",
+      "status": "completed",
+      "stage": "finished",
+      "request": {
+        "request_id": "41a630cf-edda-428b-ae25-fbfdd430cb45",
+        "kind": "snapshot",
+        "input_ids": [
+          "7f8bf9507bf64eb7b02e2d2b9c86b2f3"
+        ]
+      },
+      "artifact_ids": [
+        "c756b469a09544c9901ef3f0f23249f1"
+      ],
+      "error": null,
+      "dispatch_attempted": false,
+      "execution_kind": "preview"
+    },
+    {
+      "id": "0059a84caf714fcf8247127f07556d18",
+      "request_id": "ba8a7cb4-1d97-47e2-8a8c-87237237d526",
+      "payload_hash": "b8148c09fcda650e1f4e2b1098409e895027ae990de6bc247f6a1c5a1c0b10e8",
+      "input_fingerprint": "ca10784d62c12b70a38db0c6ceb04dc165119463b451a66fec45597a6f3c9741",
+      "kind": "ask",
+      "status": "completed",
+      "stage": "finished",
+      "request": {
+        "request_id": "ba8a7cb4-1d97-47e2-8a8c-87237237d526",
+        "kind": "ask",
+        "build_id": "a61dd4dc540348d7ba1a758409807862",
+        "llm_config_id": "22901ed6338a4dafa25e29359e7ca963",
+        "question": "생일 특별휴가를 신청하면 누구의 승인을 받아야 하나요?",
+        "top_k": 5,
+        "context_budget_chars": 4000,
+        "execute": false,
+        "retrieval": {
+          "method": "bm25",
+          "top_k": 5,
+          "context_budget_chars": 4000,
+          "candidate_k": 20,
+          "rrf_k": 60
+        },
+        "embedding_config_id": null,
+        "execute_retrieval": false
+      },
+      "artifact_ids": [
+        "b846c15cc6c74d81b4c0842d1183217a"
+      ],
+      "error": null,
+      "dispatch_attempted": false,
+      "execution_kind": "preview"
+    },
+    {
+      "id": "bdc941179af74500be6c7d8880104bb5",
+      "request_id": "11e91d01-332a-4368-8ec4-dd30b8c729e7",
+      "payload_hash": "7770390cf04a72bf728b6d022257ed192f19d734c6e1b174162e769fce2d48b6",
+      "input_fingerprint": "ca10784d62c12b70a38db0c6ceb04dc165119463b451a66fec45597a6f3c9741",
+      "kind": "ask",
+      "status": "completed",
+      "stage": "finished",
+      "request": {
+        "request_id": "11e91d01-332a-4368-8ec4-dd30b8c729e7",
+        "kind": "ask",
+        "build_id": "a61dd4dc540348d7ba1a758409807862",
+        "llm_config_id": "22901ed6338a4dafa25e29359e7ca963",
+        "question": "생일 특별휴가를 신청하면 누구의 승인을 받아야 하나요?",
+        "top_k": 5,
+        "context_budget_chars": 4000,
+        "execute": true,
+        "retrieval": {
+          "method": "bm25",
+          "top_k": 5,
+          "context_budget_chars": 4000,
+          "candidate_k": 20,
+          "rrf_k": 60
+        },
+        "embedding_config_id": null,
+        "execute_retrieval": false
+      },
+      "artifact_ids": [
+        "1010a6cd42f7425ea66211062c9091ac"
+      ],
+      "error": null,
+      "dispatch_attempted": true,
+      "execution_kind": "live"
+    },
+    {
+      "id": "3fc6e91949654920a92e9a0e5c008d54",
+      "request_id": "1de14cf3-c028-4b49-9bd8-1d64e764f187",
+      "payload_hash": "ff390d084fef01d7423ac769aa50ed0e24b4fa7c48fa45181188038676345af5",
+      "input_fingerprint": "aa49054a436f3a97ef20465de64f7c3895ab529dd54ae1e34b37e59428919b11",
+      "kind": "build",
+      "status": "completed",
+      "stage": "finished",
+      "request": {
+        "request_id": "1de14cf3-c028-4b49-9bd8-1d64e764f187",
+        "kind": "build",
+        "snapshot_id": "c756b469a09544c9901ef3f0f23249f1",
+        "chunking": {
+          "method": "fixed",
+          "size_chars": 400,
+          "overlap_chars": 80
+        },
+        "retrieval": {
+          "method": "bm25",
+          "top_k": 5,
+          "context_budget_chars": 4000,
+          "candidate_k": 20,
+          "rrf_k": 60
+        },
+        "embedding_config_id": null,
+        "execute_retrieval": false,
+        "llm_config_id": "22901ed6338a4dafa25e29359e7ca963"
+      },
+      "artifact_ids": [
+        "a61dd4dc540348d7ba1a758409807862"
+      ],
+      "error": null,
+      "dispatch_attempted": false,
+      "execution_kind": "preview"
+    }
+  ],
+  "usage": {
+    "input_tokens": 2518,
+    "output_tokens": 923,
+    "provider_duration_ms": 64644.048542
+  },
+  "ranks_with_exact_rule": [
+    1
+  ],
+  "elapsed_ms": 64684.212,
+  "requests": 1,
+  "replay_requests": 0
+}

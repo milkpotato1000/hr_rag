@@ -1,0 +1,23 @@
+{
+  "at": 1796022599.194922,
+  "pressure": 1,
+  "rss_bytes": 52609024,
+  "processes": [
+    {
+      "pid": 94463,
+      "rss_bytes": 18251776,
+      "name": "Python"
+    },
+    {
+      "pid": 94480,
+      "rss_bytes": 32555008,
+      "name": "ollama"
+    },
+    {
+      "pid": 95470,
+      "rss_bytes": 1802240,
+      "name": "ps"
+    }
+  ],
+  "disk_free": 263987642368
+}
